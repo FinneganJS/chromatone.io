@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Chromatone — see every note you hear</title>
+  <meta name="description" content="Chromatone gives each of the 12 musical notes its own color, so pitch, intervals, chords and keys become something you can see. Play, learn by color, then learn by ear.">
+  <meta name="theme-color" content="#0e0d10">
+  <meta property="og:title" content="Chromatone — see every note you hear">
+  <meta property="og:description" content="12 notes, 12 colors. Learn music by sight first, then by ear.">
+  <meta property="og:image" content="img/play-desktop.webp">
+  <meta property="og:url" content="https://chromatone.io/">
+  <link rel="icon" href="app/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="app/apple-touch-icon.png">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700,800&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="Chromatone home">
+      <img src="app/icon.svg" alt="" width="28" height="28">
+      <span>Chromatone</span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#try">Try it</a>
+      <a href="#how">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#phone">Phone</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="app/">Open the app <span aria-hidden="true">→</span></a>
+  </header>
+
+  <main id="main">
+    <!-- hero -->
+    <section class="hero" id="top">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="dots" aria-hidden="true"></span>12 notes. 12 colors.</p>
+        <h1>See every note you hear.</h1>
+        <p class="lede">Chromatone gives each of the 12 notes its own color. Learn the colors by sight, then match them to sound, until you can hear a note and know its color, and its name.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="app/">Open Chromatone <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="#try">Play it here</a>
+        </div>
+        <p class="fine">Runs in your browser on desktop and phone, even offline.</p>
+      </div>
+      <div class="hero-media reveal">
+        <figure class="shot shot-desktop">
+          <img src="img/play-desktop.webp" width="2000" height="1656" alt="Chromatone playing a C major chord: the stage shows three color bands, red for C, lime for E and blue for G, above a rainbow piano keyboard.">
+        </figure>
+        <figure class="shot shot-phone">
+          <img src="img/phone-landscape.webp" width="2000" height="924" alt="Chromatone on a phone held sideways: a colored guitar fretboard, the stage, and a colored piano across the bottom.">
+        </figure>
+      </div>
+    </section>
+
+    <!-- facts -->
+    <section class="facts" aria-label="At a glance">
+      <dl>
+        <div><dt>12</dt><dd>colors, one for each note</dd></div>
+        <div><dt>9</dt><dd>sounds, from piano synth to sax</dd></div>
+        <div><dt>5</dt><dd>levels, from sight to ear</dd></div>
+        <div><dt>18</dt><dd>chord types drawn as shapes</dd></div>
+        <div><dt>24</dt><dd>major and minor keys</dd></div>
+      </dl>
+    </section>
+
+    <!-- color marquee -->
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+    <!-- try it: signature moment -->
+    <section class="try" id="try" aria-labelledby="try-h">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="dots" aria-hidden="true"></span>Try it</p>
+        <h2 id="try-h">Press a key. Hear it, and see it.</h2>
+        <p>Every C is Scarlet, every G is Azure, in every octave. Tap the keys or use your keyboard: A W S E D F T G Y H U J K.</p>
+      </div>
+      <div class="try-stage reveal" id="try-stage">
+        <div class="try-readout" aria-live="polite">
+          <strong id="try-note">C</strong>
+          <span id="try-color">Tap a key</span>
+        </div>
+        <div class="try-keys" id="try-keys" role="group" aria-label="Piano, C to C"></div>
+      </div>
+    </section>
+
+    <!-- how it works -->
+    <section class="how" id="how" aria-labelledby="how-h">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="dots" aria-hidden="true"></span>How it works</p>
+        <h2 id="how-h">Color connects what you see to what you hear.</h2>
+        <p>Most ear training starts with sound, the hardest part. Chromatone starts with color, which you already know how to remember, then adds the sound.</p>
+      </div>
+      <ol class="steps">
+        <li class="step reveal">
+          <span class="step-n">1</span>
+          <h3>See</h3>
+          <p>A color flashes and you name the note. Then two colors flash, like Scarlet to Emerald, and you name the move: C to F, a perfect 4th.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step-n">2</span>
+          <h3>Hear and see</h3>
+          <p>Now each color comes with its sound. The same note always sounds and looks the same, so the two start to stick together.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step-n">3</span>
+          <h3>Hear</h3>
+          <p>The color goes away. You hear a note, or two, and pick the color. When you can do that, you know the note by ear.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- features: sticky screenshot swap -->
+    <section class="features" id="features" aria-labelledby="feat-h">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="dots" aria-hidden="true"></span>Inside the app</p>
+        <h2 id="feat-h">From your first note to CAGED.</h2>
+      </div>
+      <div class="feat-grid">
+        <div class="feat-sticky" aria-hidden="true">
+          <figure class="shot feat-frame">
+            <img data-feat-img="play" class="on" src="img/play-desktop.webp" width="2000" height="1656" alt="">
+            <img data-feat-img="learn" src="img/learn-desktop.webp" width="2000" height="1250" alt="">
+            <img data-feat-img="chords" src="img/chords-wheel.webp" width="2000" height="1213" alt="">
+            <img data-feat-img="keys" src="img/keys.webp" width="2000" height="1141" alt="">
+            <img data-feat-img="caged" src="img/caged.webp" width="1104" height="976" alt="">
+          </figure>
+        </div>
+        <div class="feat-list">
+          <article class="feat" data-feat="play">
+            <p class="feat-tag">Play</p>
+            <h3>A piano and a guitar neck in your note colors</h3>
+            <p>Play a full C to C octave on the piano, or the first seven frets of a guitar. Chords show up as side-by-side colors. Choose from nine sounds: soft or bright synth, organ, bass, acoustic and electric guitar, violin, tenor sax and trumpet.</p>
+            <figure class="shot feat-inline"><img src="img/play-desktop.webp" width="2000" height="1656" alt="Play mode with a C major chord sounding." loading="lazy"></figure>
+          </article>
+          <article class="feat" data-feat="learn">
+            <p class="feat-tag">Learn</p>
+            <h3>Five levels, from color to ear</h3>
+            <p>Colors, color intervals, sound and color, hear the color, and hear intervals. Each level keeps your score, streak and best run, and suggests moving up after ten in a row. Progress is saved on your device, along with the notes you miss most and what you mistake them for.</p>
+            <figure class="shot feat-inline"><img src="img/learn-desktop.webp" width="2000" height="1250" alt="Learn mode, level 2: a violet panel and a red panel with the twelve note letters below." loading="lazy"></figure>
+          </article>
+          <article class="feat" data-feat="chords">
+            <p class="feat-tag">Chords</p>
+            <h3>Every chord type has its own shape</h3>
+            <p>Your 12 colors form a wheel, in circle-of-fifths or chromatic order. Pick a root and one of 18 chord types and its notes draw a shape. A major 7th makes the same shape on every root, just turned. Each chord has its spelled notes, degrees, half steps and inversions.</p>
+            <figure class="shot feat-inline"><img src="img/chords-wheel.webp" width="2000" height="1213" alt="The chord wheel showing C major 7th as a shape joining C, E, G and B." loading="lazy"></figure>
+          </article>
+          <article class="feat" data-feat="keys">
+            <p class="feat-tag">Keys</p>
+            <h3>The circle of fifths without the confusion</h3>
+            <p>Tap any color to pick a key. The notes outside it dim, and the rest get their scale numbers. You get the key signature, the relative key, and the seven chords in the key, I ii iii IV V vi vii°, each ready to play.</p>
+            <figure class="shot feat-inline"><img src="img/keys.webp" width="2000" height="1141" alt="Keys view for G major: the wheel with out-of-key notes dimmed and the diatonic chords listed." loading="lazy"></figure>
+          </article>
+          <article class="feat" data-feat="caged">
+            <p class="feat-tag">Guitar</p>
+            <h3>Fifths and CAGED on the neck</h3>
+            <p>See a fifth as the power-chord shape, one string up and two frets over, and walk the circle on the neck. Then see the five CAGED shapes for any major, minor, 7, maj7 or m7 chord, up to the 15th fret, in your note colors. Tap a shape to strum it.</p>
+            <figure class="shot feat-inline"><img src="img/caged.webp" width="1104" height="976" alt="CAGED view: the E shape of a 7th chord highlighted on a colored guitar neck." loading="lazy"></figure>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- phone: dark punctuation -->
+    <section class="phone" id="phone" aria-labelledby="phone-h">
+      <div class="phone-copy reveal">
+        <p class="eyebrow"><span class="dots" aria-hidden="true"></span>On your phone</p>
+        <h2 id="phone-h">Turn it sideways and play.</h2>
+        <p>On a phone, Chromatone fills the screen: a guitar neck on the left, the color stage on the right, the piano across the bottom. Add it to your home screen and it opens like an app, with every sound saved for offline use.</p>
+        <ul class="ticks">
+          <li>iPhone: Share, then Add to Home Screen</li>
+          <li>Android and desktop Chrome: Install app</li>
+          <li>Works with no connection after the first visit</li>
+        </ul>
+        <a class="btn btn-primary" href="app/">Open Chromatone <span aria-hidden="true">→</span></a>
+      </div>
+      <figure class="shot phone-shot reveal">
+        <img src="img/phone-landscape.webp" width="2000" height="924" alt="Chromatone on a phone in landscape with two notes lit on the fretboard and piano." loading="lazy">
+      </figure>
+    </section>
+
+    <!-- faq -->
+    <section class="faq" id="faq" aria-labelledby="faq-h">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="dots" aria-hidden="true"></span>Questions</p>
+        <h2 id="faq-h">Good to know.</h2>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>Do I need perfect pitch?</summary>
+          <p>No. Chromatone is for building your ear, not testing it. You start with colors, which anyone can learn, and add sound a step at a time.</p>
+        </details>
+        <details>
+          <summary>Does a note's color change with the octave?</summary>
+          <p>No. Every C is Scarlet, high or low, so one color always means one note. The octave shows as a number. If you want it, a "Shade by octave" switch makes low notes darker and high notes lighter.</p>
+        </details>
+        <details>
+          <summary>Why these colors?</summary>
+          <p>The 12 colors go around the color wheel one step per half step, from Scarlet (C) through Fuchsia (B). Neighbors on the piano get neighboring colors. There's also a palette where C, E and G♯ are white, gray and black.</p>
+        </details>
+        <details>
+          <summary>Is it only for piano?</summary>
+          <p>No. There's a guitar fretboard alongside the piano, plus fifths and CAGED shapes on the neck in Chords mode. Sounds include bass, acoustic and electric guitar, violin, tenor sax and trumpet.</p>
+        </details>
+        <details>
+          <summary>Does it work offline?</summary>
+          <p>Yes. After the first visit, the app and all of its instrument recordings are saved on your device, so it works with no connection.</p>
+        </details>
+        <details>
+          <summary>Where is my progress saved?</summary>
+          <p>In your browser, on your device. Nothing is sent anywhere. You can reset it from Learn mode at any time.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- closer -->
+    <section class="closer" aria-labelledby="close-h">
+      <img class="closer-ring" src="app/icon.svg" alt="" width="220" height="220">
+      <h2 id="close-h">Start seeing music.</h2>
+      <p>12 colors. One for every note. Learn them by sight, then by ear.</p>
+      <div class="cta-row center">
+        <a class="btn btn-primary" href="app/">Open Chromatone <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="#try">Play it here</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot-brand"><img src="app/icon.svg" alt="" width="22" height="22"> Chromatone</div>
+    <nav aria-label="Footer">
+      <a href="app/">App</a>
+      <a href="#how">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <p>© 2026 Chromatone · chromatone.io</p>
+  </footer>
+
+  <script src="site.js" defer></script>
+</body>
+</html>
